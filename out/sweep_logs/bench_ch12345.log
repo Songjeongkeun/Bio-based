@@ -1,0 +1,72 @@
+[ch12345] out/OpenPhenom_ch12345_rxrx3_core_embeddings.parquet
+  embeddings: 222,601 rows x 384 features, 222,601 unique wells
+  merged: 222,601 wells (100.0% of 222,601 metadata rows)
+  EMPTY_control wells for PCA/center-scale fit: 35,546
+  fitting aligner (pca_centerscale_on_controls)...
+  aligned embeddings: (222601, 384)
+  map_data: 14,090 perturbation rows (CRISPR=736, COMPOUND=13,354)
+
+Computing recall (known_relationship_benchmark, CRISPR only)...
+736 perturbations exist in the map.
+1209 relationships are used from the benchmark source CORUM
+958 relationships are used from the benchmark source HuMAP
+569 relationships are used from the benchmark source Reactome
+495 relationships are used from the benchmark source SIGNOR
+1737 relationships are used from the benchmark source StringDB
+
+=== KNOWN RELATIONSHIP RECALL ===
+  label  null_distribution_size  query_distribution_size  recall_0.05_0.95   source
+ch12345                  270480                     1209          0.322581    CORUM
+ch12345                  270480                      958          0.384134    HuMAP
+ch12345                  270480                      569          0.159930 Reactome
+ch12345                  270480                      495          0.137374   SIGNOR
+ch12345                  270480                     1737          0.287853 StringDB
+
+Computing compound-gene benchmark over 40 seeds...
+  checkpointing to ch12345_compound_gene_seeds.csv
+  seed 10/40  (4.1 min)
+  seed 20/40  (7.8 min)
+  seed 30/40  (11.5 min)
+  seed 40/40  (15.2 min)
+  raw results: (360, 13), columns: ['label', 'concentration', 'average_precision', 'auc_roc', 'ap_quantile_0.5', 'ap_quantile_0.75', 'ap_quantile_0.95', 'average_precision_baseline', 'auc_roc_baseline', 'ap_quantile_0.5_baseline', 'ap_quantile_0.75_baseline', 'ap_quantile_0.95_baseline', 'seed']
+
+=== COMPOUND-GENE BENCHMARK (per concentration) ===
+  label            metric concentration  score_mean  score_std  baseline_mean  baseline_std  lift_over_baseline  n_seeds
+ch12345         median_AP        0.0025    0.166147   0.007121       0.163772      0.006069            0.002375       40
+ch12345         median_AP          0.01    0.168643   0.005679       0.164047      0.006775            0.004596       40
+ch12345         median_AP         0.025    0.178587   0.009499       0.163344      0.006941            0.015244       40
+ch12345         median_AP           0.1    0.187529   0.009619       0.162720      0.007905            0.024808       40
+ch12345         median_AP          0.25    0.174395   0.008951       0.162097      0.007650            0.012298       40
+ch12345         median_AP           1.0    0.187386   0.011435       0.164287      0.005987            0.023099       40
+ch12345         median_AP          10.0    0.183156   0.010502       0.165285      0.006514            0.017871       40
+ch12345         median_AP           2.5    0.196611   0.009311       0.165035      0.005762            0.031575       40
+ch12345         median_AP           max    0.198426   0.014414       0.163332      0.006245            0.035095       40
+ch12345 upper_quantile_AP        0.0025    0.313295   0.016010       0.293612      0.016257            0.019683       40
+ch12345 upper_quantile_AP          0.01    0.313194   0.014095       0.293258      0.014398            0.019936       40
+ch12345 upper_quantile_AP         0.025    0.333368   0.011092       0.298192      0.015732            0.035176       40
+ch12345 upper_quantile_AP           0.1    0.356228   0.018838       0.290784      0.016750            0.065444       40
+ch12345 upper_quantile_AP          0.25    0.344153   0.015773       0.290208      0.013232            0.053945       40
+ch12345 upper_quantile_AP           1.0    0.346749   0.015816       0.294517      0.014634            0.052231       40
+ch12345 upper_quantile_AP          10.0    0.334304   0.016363       0.297672      0.017068            0.036633       40
+ch12345 upper_quantile_AP           2.5    0.365835   0.023764       0.296658      0.017414            0.069178       40
+ch12345 upper_quantile_AP           max    0.367376   0.035428       0.292746      0.016463            0.074630       40
+ch12345           mean_AP        0.0025    0.234394   0.009001       0.220221      0.007364            0.014173       40
+ch12345           mean_AP          0.01    0.231227   0.007880       0.221354      0.007019            0.009872       40
+ch12345           mean_AP         0.025    0.252966   0.008302       0.222897      0.008570            0.030070       40
+ch12345           mean_AP           0.1    0.265517   0.007734       0.219983      0.008284            0.045533       40
+ch12345           mean_AP          0.25    0.256345   0.010452       0.220089      0.007651            0.036256       40
+ch12345           mean_AP           1.0    0.260620   0.007790       0.222465      0.007427            0.038155       40
+ch12345           mean_AP          10.0    0.253839   0.010332       0.224713      0.009233            0.029126       40
+ch12345           mean_AP           2.5    0.279514   0.009875       0.223828      0.007820            0.055686       40
+ch12345           mean_AP           max    0.275618   0.015467       0.222140      0.006930            0.053478       40
+ch12345        mean_AUROC        0.0025    0.512363   0.010624       0.499283      0.010901            0.013080       40
+ch12345        mean_AUROC          0.01    0.504671   0.009171       0.500591      0.010365            0.004080       40
+ch12345        mean_AUROC         0.025    0.540238   0.010372       0.499842      0.010942            0.040395       40
+ch12345        mean_AUROC           0.1    0.545553   0.009293       0.496084      0.012488            0.049469       40
+ch12345        mean_AUROC          0.25    0.524902   0.010438       0.498508      0.009288            0.026394       40
+ch12345        mean_AUROC           1.0    0.536152   0.010326       0.499527      0.008619            0.036625       40
+ch12345        mean_AUROC          10.0    0.530420   0.011930       0.502408      0.012116            0.028012       40
+ch12345        mean_AUROC           2.5    0.551779   0.011134       0.501479      0.010743            0.050300       40
+ch12345        mean_AUROC           max    0.550679   0.015395       0.500295      0.009863            0.050384       40
+
+[ch12345] done in 15.2 min

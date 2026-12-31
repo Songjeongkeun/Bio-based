@@ -1,0 +1,18 @@
+# harness/ 와 scripts/ 가 직접 import 하는 것. 실제 설치 버전에서 읽었다.
+# imagecodecs 가 JP2 디코더다 -- 빠지면 추론이 시작도 못 한다.
+# EFAAR_benchmarking 은 자체 의존성이 따로 있다 (해당 저장소 참조).
+
+torch==2.6.0+cu124
+numpy==2.4.6
+pandas==2.3.3
+pyarrow==27.0.0
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+imagecodecs==2026.3.6
+Pillow==13.0.0
+transformers==4.57.6
+huggingface-hub==0.36.2
+
+torchvision==0.21.0+cu124  # dinov2 가 요구
+timm==1.0.32  # dinov2 가 요구

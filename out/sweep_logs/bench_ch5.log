@@ -1,0 +1,72 @@
+[ch5] D:\KDT\기반바이오\rxrx3_1ch\out\OpenPhenom_ch5_rxrx3_core_embeddings.parquet
+  embeddings: 222,601 rows x 384 features, 222,601 unique wells
+  merged: 222,601 wells (100.0% of 222,601 metadata rows)
+  EMPTY_control wells for PCA/center-scale fit: 35,546
+  fitting aligner (pca_centerscale_on_controls)...
+  aligned embeddings: (222601, 384)
+  map_data: 14,090 perturbation rows (CRISPR=736, COMPOUND=13,354)
+
+Computing recall (known_relationship_benchmark, CRISPR only)...
+736 perturbations exist in the map.
+1209 relationships are used from the benchmark source CORUM
+958 relationships are used from the benchmark source HuMAP
+569 relationships are used from the benchmark source Reactome
+495 relationships are used from the benchmark source SIGNOR
+1737 relationships are used from the benchmark source StringDB
+
+=== KNOWN RELATIONSHIP RECALL ===
+label  null_distribution_size  query_distribution_size  recall_0.05_0.95   source
+  ch5                  270480                     1209          0.328371    CORUM
+  ch5                  270480                      958          0.381002    HuMAP
+  ch5                  270480                      569          0.138840 Reactome
+  ch5                  270480                      495          0.141414   SIGNOR
+  ch5                  270480                     1737          0.290731 StringDB
+
+Computing compound-gene benchmark over 40 seeds...
+  checkpointing to ch5_compound_gene_seeds.csv
+  seed 10/40  (4.3 min)
+  seed 20/40  (8.3 min)
+  seed 30/40  (12.3 min)
+  seed 40/40  (16.2 min)
+  raw results: (360, 13), columns: ['label', 'concentration', 'average_precision', 'auc_roc', 'ap_quantile_0.5', 'ap_quantile_0.75', 'ap_quantile_0.95', 'average_precision_baseline', 'auc_roc_baseline', 'ap_quantile_0.5_baseline', 'ap_quantile_0.75_baseline', 'ap_quantile_0.95_baseline', 'seed']
+
+=== COMPOUND-GENE BENCHMARK (per concentration) ===
+label            metric concentration  score_mean  score_std  baseline_mean  baseline_std  lift_over_baseline  n_seeds
+  ch5         median_AP        0.0025    0.169316   0.006148       0.163772      0.006069            0.005544       40
+  ch5         median_AP          0.01    0.163190   0.005657       0.164047      0.006775           -0.000857       40
+  ch5         median_AP         0.025    0.184436   0.008996       0.163344      0.006941            0.021092       40
+  ch5         median_AP           0.1    0.168010   0.007590       0.162720      0.007905            0.005289       40
+  ch5         median_AP          0.25    0.172014   0.007281       0.162097      0.007650            0.009918       40
+  ch5         median_AP           1.0    0.180421   0.008206       0.164287      0.005987            0.016134       40
+  ch5         median_AP          10.0    0.175392   0.009536       0.165285      0.006514            0.010107       40
+  ch5         median_AP           2.5    0.180105   0.009413       0.165035      0.005762            0.015070       40
+  ch5         median_AP           max    0.178172   0.013132       0.163332      0.006245            0.014841       40
+  ch5 upper_quantile_AP        0.0025    0.313737   0.014862       0.293612      0.016257            0.020124       40
+  ch5 upper_quantile_AP          0.01    0.298042   0.015437       0.293258      0.014398            0.004785       40
+  ch5 upper_quantile_AP         0.025    0.338237   0.012342       0.298192      0.015732            0.040044       40
+  ch5 upper_quantile_AP           0.1    0.330507   0.014930       0.290784      0.016750            0.039723       40
+  ch5 upper_quantile_AP          0.25    0.331936   0.011716       0.290208      0.013232            0.041728       40
+  ch5 upper_quantile_AP           1.0    0.339646   0.016193       0.294517      0.014634            0.045129       40
+  ch5 upper_quantile_AP          10.0    0.334851   0.012819       0.297672      0.017068            0.037179       40
+  ch5 upper_quantile_AP           2.5    0.330940   0.013581       0.296658      0.017414            0.034283       40
+  ch5 upper_quantile_AP           max    0.340600   0.026261       0.292746      0.016463            0.047854       40
+  ch5           mean_AP        0.0025    0.230618   0.008660       0.220221      0.007364            0.010397       40
+  ch5           mean_AP          0.01    0.224369   0.006841       0.221354      0.007019            0.003015       40
+  ch5           mean_AP         0.025    0.249886   0.007814       0.222897      0.008570            0.026989       40
+  ch5           mean_AP           0.1    0.237789   0.008782       0.219983      0.008284            0.017806       40
+  ch5           mean_AP          0.25    0.245027   0.008959       0.220089      0.007651            0.024938       40
+  ch5           mean_AP           1.0    0.250058   0.009874       0.222465      0.007427            0.027594       40
+  ch5           mean_AP          10.0    0.245180   0.009584       0.224713      0.009233            0.020467       40
+  ch5           mean_AP           2.5    0.248823   0.009613       0.223828      0.007820            0.024996       40
+  ch5           mean_AP           max    0.251501   0.014761       0.222140      0.006930            0.029361       40
+  ch5        mean_AUROC        0.0025    0.518450   0.010054       0.499283      0.010901            0.019168       40
+  ch5        mean_AUROC          0.01    0.501414   0.009168       0.500591      0.010365            0.000823       40
+  ch5        mean_AUROC         0.025    0.533662   0.009636       0.499842      0.010942            0.033820       40
+  ch5        mean_AUROC           0.1    0.514845   0.010802       0.496084      0.012488            0.018761       40
+  ch5        mean_AUROC          0.25    0.531344   0.011783       0.498508      0.009288            0.032835       40
+  ch5        mean_AUROC           1.0    0.539237   0.011408       0.499527      0.008619            0.039710       40
+  ch5        mean_AUROC          10.0    0.534586   0.014200       0.502408      0.012116            0.032178       40
+  ch5        mean_AUROC           2.5    0.527306   0.012591       0.501479      0.010743            0.025828       40
+  ch5        mean_AUROC           max    0.529056   0.017931       0.500295      0.009863            0.028761       40
+
+[ch5] done in 16.3 min

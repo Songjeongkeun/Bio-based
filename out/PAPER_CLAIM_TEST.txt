@@ -1,0 +1,36 @@
+========================================================================
+CLAIM 1 -- does dropping ch6 improve gene-gene recall?
+========================================================================
+          pairs  hits_6ch  hits_5ch  delta  recall_6ch  recall_5ch  pct_pt
+source                                                                    
+CORUM      1209       394       390     -4      0.3259      0.3226   -0.33
+HuMAP       958       372       368     -4      0.3883      0.3841   -0.42
+Reactome    569        97        91     -6      0.1705      0.1599   -1.05
+SIGNOR      495        77        68     -9      0.1556      0.1374   -1.82
+StringDB   1737       516       500    -16      0.2971      0.2879   -0.92
+
+  5ch better on 0/5 sources, worse on 5
+  two-sided sign test p = 0.0625
+  total hits: 6ch 1456, 5ch 1417 (-39)
+  NOTE: sources share gene pairs, so they are not independent; the
+        sign test overstates confidence. Direction is the real signal.
+
+========================================================================
+CLAIM 2 -- compound-gene, with seed-to-seed error
+========================================================================
+                   lift_6ch  lift_5ch     diff  sem_diff    sigma
+metric                                                           
+mean_AP             0.05182   0.05348  0.00166   0.00350  0.47535
+mean_AUROC          0.04743   0.05038  0.00295   0.00340  0.86846
+median_AP           0.03306   0.03509  0.00204   0.00347  0.58609
+upper_quantile_AP   0.07716   0.07463 -0.00253   0.00786 -0.32158
+
+  |sigma| < 2  =>  difference is inside the noise; treat as a tie.
+  metrics resolved at >=2 sigma: NONE
+
+========================================================================
+VERDICT vs the paper
+========================================================================
+  paper (RxRx1, perturbation classification): drop ch6 -> +2 pct pt
+  here  (rxrx3-core, gene-gene recall)      : drop ch6 -> -0.91 pct pt mean, worse on 5/5 sources
+  here  (rxrx3-core, compound-gene)         : tie, no metric resolved

@@ -1,0 +1,21 @@
+{
+  "model": "DINO-BoC (PCA-384)",
+  "align": "tvn",
+  "agg": "mean",
+  "seeds": 100,
+  "map_rows": 14090,
+  "perturbation_types": {
+    "COMPOUND": 13354,
+    "CRISPR": 736
+  },
+  "dim": 384,
+  "quantiles": [
+    0.5,
+    0.75,
+    0.95
+  ],
+  "minutes": 37.7,
+  "notes": [
+    "ComplexWarning: Casting complex values to real discards the imaginary part"
+  ]
+}

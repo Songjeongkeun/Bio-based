@@ -1,0 +1,147 @@
+[ch12345] channels=[1, 2, 3, 4, 5]  35 shards  batch_sites=32
+D:\KDT\기반바이오\rxrx3_1ch\.venv\Lib\site-packages\timm\models\helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[ch12345] model on cuda
+D:\KDT\기반바이오\rxrx3_1ch\.venv\Lib\site-packages\torch\nn\modules\instancenorm.py:115: UserWarning: input's size at dim=1 does not match num_features. You can silence this warning by not passing in num_features, which is not used because affine=False
+  warnings.warn(
+  [ch12345] 3,200 sites | 37.4 sites/s | 1.4 min | ETA 98 min
+      VRAM peak 4.67 GB
+  [ch12345] 6,400 sites | 39.0 sites/s | 2.7 min | ETA 92 min
+      VRAM peak 4.67 GB
+  [ch12345] 9,600 sites | 39.5 sites/s | 4.1 min | ETA 90 min
+      VRAM peak 4.67 GB
+  [ch12345] 12,800 sites | 39.7 sites/s | 5.4 min | ETA 88 min
+      VRAM peak 4.67 GB
+  [ch12345] 16,000 sites | 39.9 sites/s | 6.7 min | ETA 86 min
+      VRAM peak 4.67 GB
+  [ch12345] 19,200 sites | 40.0 sites/s | 8.0 min | ETA 85 min
+      VRAM peak 4.67 GB
+  [ch12345] 22,400 sites | 40.0 sites/s | 9.3 min | ETA 83 min
+      VRAM peak 4.67 GB
+  [ch12345] 25,600 sites | 40.1 sites/s | 10.6 min | ETA 82 min
+      VRAM peak 4.67 GB
+  [ch12345] 28,800 sites | 40.1 sites/s | 12.0 min | ETA 81 min
+      VRAM peak 4.67 GB
+  [ch12345] 32,000 sites | 40.1 sites/s | 13.3 min | ETA 79 min
+      VRAM peak 4.67 GB
+  [ch12345] 35,200 sites | 40.2 sites/s | 14.6 min | ETA 78 min
+      VRAM peak 4.67 GB
+  [ch12345] 38,400 sites | 40.2 sites/s | 15.9 min | ETA 76 min
+      VRAM peak 4.67 GB
+  [ch12345] 41,600 sites | 40.2 sites/s | 17.2 min | ETA 75 min
+      VRAM peak 4.67 GB
+  [ch12345] 44,800 sites | 40.2 sites/s | 18.6 min | ETA 74 min
+      VRAM peak 4.67 GB
+  [ch12345] 48,000 sites | 40.2 sites/s | 19.9 min | ETA 72 min
+      VRAM peak 4.67 GB
+  [ch12345] 51,200 sites | 40.2 sites/s | 21.2 min | ETA 71 min
+      VRAM peak 4.67 GB
+  [ch12345] 54,400 sites | 40.0 sites/s | 22.6 min | ETA 70 min
+      VRAM peak 4.67 GB
+  [ch12345] 57,600 sites | 39.9 sites/s | 24.1 min | ETA 69 min
+      VRAM peak 4.67 GB
+  [ch12345] 60,800 sites | 39.8 sites/s | 25.5 min | ETA 68 min
+      VRAM peak 4.67 GB
+  [ch12345] 64,000 sites | 39.7 sites/s | 26.9 min | ETA 67 min
+      VRAM peak 4.67 GB
+  [ch12345] 67,200 sites | 39.8 sites/s | 28.2 min | ETA 65 min
+      VRAM peak 4.67 GB
+  [ch12345] 70,400 sites | 39.8 sites/s | 29.5 min | ETA 64 min
+      VRAM peak 4.67 GB
+  [ch12345] 73,600 sites | 39.8 sites/s | 30.8 min | ETA 62 min
+      VRAM peak 4.67 GB
+  [ch12345] 76,800 sites | 39.7 sites/s | 32.2 min | ETA 61 min
+      VRAM peak 4.67 GB
+  [ch12345] 80,000 sites | 39.6 sites/s | 33.6 min | ETA 60 min
+      VRAM peak 4.67 GB
+  [ch12345] 83,200 sites | 39.6 sites/s | 35.1 min | ETA 59 min
+      VRAM peak 4.67 GB
+  [ch12345] 86,400 sites | 39.5 sites/s | 36.5 min | ETA 57 min
+      VRAM peak 4.67 GB
+  [ch12345] 89,600 sites | 39.4 sites/s | 37.9 min | ETA 56 min
+      VRAM peak 4.67 GB
+  [ch12345] 92,800 sites | 39.4 sites/s | 39.3 min | ETA 55 min
+      VRAM peak 4.67 GB
+  [ch12345] 96,000 sites | 39.4 sites/s | 40.7 min | ETA 54 min
+      VRAM peak 4.67 GB
+  [ch12345] 99,200 sites | 39.4 sites/s | 42.0 min | ETA 52 min
+      VRAM peak 4.67 GB
+  [ch12345] 102,400 sites | 39.4 sites/s | 43.3 min | ETA 51 min
+      VRAM peak 4.67 GB
+  [ch12345] 105,600 sites | 39.4 sites/s | 44.7 min | ETA 50 min
+      VRAM peak 4.67 GB
+  [ch12345] 108,800 sites | 39.3 sites/s | 46.1 min | ETA 48 min
+      VRAM peak 4.67 GB
+  [ch12345] 112,000 sites | 39.3 sites/s | 47.5 min | ETA 47 min
+      VRAM peak 4.67 GB
+  [ch12345] 115,200 sites | 39.2 sites/s | 49.0 min | ETA 46 min
+      VRAM peak 4.67 GB
+  [ch12345] 118,400 sites | 39.1 sites/s | 50.4 min | ETA 44 min
+      VRAM peak 4.67 GB
+  [ch12345] 121,600 sites | 39.0 sites/s | 51.9 min | ETA 43 min
+      VRAM peak 4.67 GB
+  [ch12345] 124,800 sites | 39.0 sites/s | 53.4 min | ETA 42 min
+      VRAM peak 4.67 GB
+  [ch12345] 128,000 sites | 38.9 sites/s | 54.8 min | ETA 40 min
+      VRAM peak 4.67 GB
+  [ch12345] 131,200 sites | 39.0 sites/s | 56.1 min | ETA 39 min
+      VRAM peak 4.67 GB
+  [ch12345] 134,400 sites | 39.0 sites/s | 57.4 min | ETA 38 min
+      VRAM peak 4.67 GB
+  [ch12345] 137,600 sites | 39.0 sites/s | 58.8 min | ETA 36 min
+      VRAM peak 4.67 GB
+  [ch12345] 140,800 sites | 38.9 sites/s | 60.3 min | ETA 35 min
+      VRAM peak 4.67 GB
+  [ch12345] 144,000 sites | 38.9 sites/s | 61.7 min | ETA 34 min
+      VRAM peak 4.67 GB
+  [ch12345] 147,200 sites | 38.8 sites/s | 63.2 min | ETA 32 min
+      VRAM peak 4.67 GB
+  [ch12345] 150,400 sites | 38.8 sites/s | 64.6 min | ETA 31 min
+      VRAM peak 4.67 GB
+  [ch12345] 153,600 sites | 38.7 sites/s | 66.1 min | ETA 30 min
+      VRAM peak 4.67 GB
+  [ch12345] 156,800 sites | 38.7 sites/s | 67.6 min | ETA 28 min
+      VRAM peak 4.67 GB
+  [ch12345] 160,000 sites | 38.7 sites/s | 69.0 min | ETA 27 min
+      VRAM peak 4.67 GB
+  [ch12345] 163,200 sites | 38.7 sites/s | 70.3 min | ETA 26 min
+      VRAM peak 4.67 GB
+  [ch12345] 166,400 sites | 38.7 sites/s | 71.6 min | ETA 24 min
+      VRAM peak 4.67 GB
+  [ch12345] 169,600 sites | 38.7 sites/s | 73.0 min | ETA 23 min
+      VRAM peak 4.67 GB
+  [ch12345] 172,800 sites | 38.7 sites/s | 74.4 min | ETA 21 min
+      VRAM peak 4.67 GB
+  [ch12345] 176,000 sites | 38.7 sites/s | 75.8 min | ETA 20 min
+      VRAM peak 4.67 GB
+  [ch12345] 179,200 sites | 38.7 sites/s | 77.2 min | ETA 19 min
+      VRAM peak 4.67 GB
+  [ch12345] 182,400 sites | 38.7 sites/s | 78.6 min | ETA 17 min
+      VRAM peak 4.67 GB
+  [ch12345] 185,600 sites | 38.6 sites/s | 80.1 min | ETA 16 min
+      VRAM peak 4.67 GB
+  [ch12345] 188,800 sites | 38.6 sites/s | 81.5 min | ETA 15 min
+      VRAM peak 4.67 GB
+  [ch12345] 192,000 sites | 38.6 sites/s | 82.9 min | ETA 13 min
+      VRAM peak 4.67 GB
+  [ch12345] 195,200 sites | 38.6 sites/s | 84.2 min | ETA 12 min
+      VRAM peak 4.67 GB
+  [ch12345] 198,400 sites | 38.6 sites/s | 85.6 min | ETA 10 min
+      VRAM peak 4.67 GB
+  [ch12345] 201,600 sites | 38.6 sites/s | 87.0 min | ETA 9 min
+      VRAM peak 4.67 GB
+  [ch12345] 204,800 sites | 38.6 sites/s | 88.4 min | ETA 8 min
+      VRAM peak 4.67 GB
+  [ch12345] 208,000 sites | 38.6 sites/s | 89.8 min | ETA 6 min
+      VRAM peak 4.67 GB
+  [ch12345] 211,200 sites | 38.6 sites/s | 91.2 min | ETA 5 min
+      VRAM peak 4.67 GB
+  [ch12345] 214,400 sites | 38.6 sites/s | 92.7 min | ETA 4 min
+      VRAM peak 4.67 GB
+  [ch12345] 217,600 sites | 38.5 sites/s | 94.1 min | ETA 2 min
+      VRAM peak 4.67 GB
+  [ch12345] 220,800 sites | 38.5 sites/s | 95.6 min | ETA 1 min
+      VRAM peak 4.67 GB
+[ch12345] 222,601 rows, 222,601 unique wells
+[ch12345] wrote D:\KDT\기반바이오\rxrx3_1ch\out\OpenPhenom_ch12345_rxrx3_core_embeddings.parquet  (96.5 min)

@@ -1,0 +1,43 @@
+[ch6] 35 shards
+D:\KDT\기반바이오\rxrx3_1ch\.venv\Lib\site-packages\timm\models\helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[ch6] model on cuda
+D:\KDT\기반바이오\rxrx3_1ch\.venv\Lib\site-packages\torch\nn\modules\instancenorm.py:115: UserWarning: input's size at dim=1 does not match num_features. You can silence this warning by not passing in num_features, which is not used because affine=False
+  warnings.warn(
+  [ch6] 6,400 sites | 184.0 sites/s | 0.6 min
+  [ch6] 12,800 sites | 206.0 sites/s | 1.0 min
+  [ch6] 19,200 sites | 215.4 sites/s | 1.5 min
+  [ch6] 25,600 sites | 219.8 sites/s | 1.9 min
+  [ch6] 32,000 sites | 222.2 sites/s | 2.4 min
+  [ch6] 38,400 sites | 224.5 sites/s | 2.9 min
+  [ch6] 44,800 sites | 226.2 sites/s | 3.3 min
+  [ch6] 51,200 sites | 226.9 sites/s | 3.8 min
+  [ch6] 57,600 sites | 228.1 sites/s | 4.2 min
+  [ch6] 64,000 sites | 228.3 sites/s | 4.7 min
+  [ch6] 70,400 sites | 229.2 sites/s | 5.1 min
+  [ch6] 76,800 sites | 229.8 sites/s | 5.6 min
+  [ch6] 83,200 sites | 230.1 sites/s | 6.0 min
+  [ch6] 89,600 sites | 230.3 sites/s | 6.5 min
+  [ch6] 96,000 sites | 230.6 sites/s | 6.9 min
+  [ch6] 102,400 sites | 231.0 sites/s | 7.4 min
+  [ch6] 108,800 sites | 231.4 sites/s | 7.8 min
+  [ch6] 115,200 sites | 231.6 sites/s | 8.3 min
+  [ch6] 121,600 sites | 231.8 sites/s | 8.7 min
+  [ch6] 128,000 sites | 231.9 sites/s | 9.2 min
+  [ch6] 134,400 sites | 232.1 sites/s | 9.6 min
+  [ch6] 140,800 sites | 232.2 sites/s | 10.1 min
+  [ch6] 147,200 sites | 232.4 sites/s | 10.6 min
+  [ch6] 153,600 sites | 232.5 sites/s | 11.0 min
+  [ch6] 160,000 sites | 232.6 sites/s | 11.5 min
+  [ch6] 166,400 sites | 232.8 sites/s | 11.9 min
+  [ch6] 172,800 sites | 233.0 sites/s | 12.4 min
+  [ch6] 179,200 sites | 233.0 sites/s | 12.8 min
+  [ch6] 185,600 sites | 233.1 sites/s | 13.3 min
+  [ch6] 192,000 sites | 233.2 sites/s | 13.7 min
+  [ch6] 198,400 sites | 233.3 sites/s | 14.2 min
+  [ch6] 204,800 sites | 233.3 sites/s | 14.6 min
+  [ch6] 211,200 sites | 233.4 sites/s | 15.1 min
+  [ch6] 217,600 sites | 233.2 sites/s | 15.6 min
+[ch6] 222,601 rows, 222,601 unique wells
+[ch6] wrote D:\KDT\기반바이오\rxrx3_1ch\out\OpenPhenom_ch6_rxrx3_core_embeddings.parquet  (16.1 min)

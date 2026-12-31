@@ -1,0 +1,32 @@
+# gitignore 는 줄 끝 주석을 지원하지 않는다.
+# "data_raw/  # 설명" 은 그 문자열 전체를 패턴으로 읽어 아무것도 걸러내지 않는다.
+# 주석은 반드시 제 줄에 쓴다.
+
+# 대용량 데이터 — 합계 약 23 GB, 저장소에 넣지 않는다
+# data_raw: RxRx3-core JP2 샤드, 메타데이터, 임베딩 parquet (18 GB)
+# out/*.parquet: 채널 스윕 임베딩 (3.5 GB). 같은 폴더의 CSV/PNG/로그는 올린다
+# hf_cache: HuggingFace 캐시 (680 MB)
+data_raw/
+out/*.parquet
+hf_cache/
+
+# 가중치 — 재배포하지 않는다
+# DINO-BoC 체크포인트는 Meta 비상업 라이선스, OpenPhenom-S/16은 Non-Commercial
+# EULA 로 받은 것이다. 각자 원본에서 받아야 한다 (README 참조).
+weights/
+
+# 서드파티 코드 — 각자 클론한다 (README 에 커밋 해시 명시)
+dinov2/
+EFAAR_benchmarking/
+
+# DTI 시드 체크포인트 — 집계본 _seeds.parquet 만 올린다
+results/dti/*.seeds/
+
+# 파이썬
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# 백업
+*.bak
